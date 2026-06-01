@@ -1,0 +1,23 @@
+# Archivos subidos por usuarios
+uploads/*
+!uploads/.gitkeep
+
+# Variables de entorno
+.env
+.env.local
+
+# Configuración local
+config/local.php
+
+# Logs
+*.log
+
+# Dependencias futuras
+vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VS Code (opcional)
+.vscode/
